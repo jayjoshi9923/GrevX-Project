@@ -1,4 +1,4 @@
-# Department Admin Credentials
+# Department Admin Credentials  
 
 ## Admin Login Details
 
@@ -28,3 +28,5 @@ npm run seed:admins
 ```
 
 This will create or update all 5 department admins in the database.
+
+##Thank You!
